@@ -1,0 +1,6 @@
+{
+  "name": "GauDhan Dairy Pro",
+  "description": "गौधन डेयरी प्रो - गाय/भैंस रिकॉर्ड, सुबह-शाम दूध हिसाब, खर्च, ग्राहक खाता, WhatsApp बिल और AI मुनाफा सलाह।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
